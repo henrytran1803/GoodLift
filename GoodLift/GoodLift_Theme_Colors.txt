@@ -1,0 +1,22 @@
+
+🎨 GoodLift Theme Colors
+
+Dark Theme:
+- Primary Color: #1B1F3B (Navy Dark)
+- Accent Color: #D7263D (Deep Red)
+- Background Color: #121212 (Soft Black)
+- Secondary Background Color: #1E1E1E (Dark Gray)
+- Text Primary: #FFFFFF (White)
+- Text Secondary: #BBBBBB (Light Gray)
+- Success Color: #FFC857 (Gold Yellow)
+- Border/Divider Color: #2C2C2E (Dark Divider)
+
+Light Theme:
+- Primary Color: #1B1F3B (Navy Dark)
+- Accent Color: #D7263D (Deep Red)
+- Background Color: #FFFFFF (White)
+- Secondary Background Color: #F2F2F7 (iOS Light Gray)
+- Text Primary: #1B1F3B (Navy Dark)
+- Text Secondary: #4B4B4B (Dark Gray)
+- Success Color: #FFC857 (Gold Yellow)
+- Border/Divider Color: #C6C6C8 (Light Divider)

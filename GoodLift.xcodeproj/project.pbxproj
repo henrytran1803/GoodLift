@@ -1,0 +1,585 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D53850A42DBF1DF7008DE191 /* readme.md in Resources */ = {isa = PBXBuildFile; fileRef = D53850A32DBF1DF7008DE191 /* readme.md */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D53850862DBF1DDD008DE191 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D53850642DBF1DDC008DE191 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D538506B2DBF1DDC008DE191;
+			remoteInfo = GoodLift;
+		};
+		D53850902DBF1DDD008DE191 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D53850642DBF1DDC008DE191 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D538506B2DBF1DDC008DE191;
+			remoteInfo = GoodLift;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		D538506C2DBF1DDC008DE191 /* GoodLift.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GoodLift.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D53850852DBF1DDD008DE191 /* GoodLiftTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GoodLiftTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D538508F2DBF1DDD008DE191 /* GoodLiftUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GoodLiftUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D53850A32DBF1DF7008DE191 /* readme.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = readme.md; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		D53850972DBF1DDD008DE191 /* Exceptions for "GoodLift" folder in "GoodLift" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = D538506B2DBF1DDC008DE191 /* GoodLift */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		D538506E2DBF1DDC008DE191 /* GoodLift */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				D53850972DBF1DDD008DE191 /* Exceptions for "GoodLift" folder in "GoodLift" target */,
+			);
+			path = GoodLift;
+			sourceTree = "<group>";
+		};
+		D53850882DBF1DDD008DE191 /* GoodLiftTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = GoodLiftTests;
+			sourceTree = "<group>";
+		};
+		D53850922DBF1DDD008DE191 /* GoodLiftUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = GoodLiftUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D53850692DBF1DDC008DE191 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D53850822DBF1DDD008DE191 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D538508C2DBF1DDD008DE191 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D53850632DBF1DDC008DE191 = {
+			isa = PBXGroup;
+			children = (
+				D53850A32DBF1DF7008DE191 /* readme.md */,
+				D538506E2DBF1DDC008DE191 /* GoodLift */,
+				D53850882DBF1DDD008DE191 /* GoodLiftTests */,
+				D53850922DBF1DDD008DE191 /* GoodLiftUITests */,
+				D538506D2DBF1DDC008DE191 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D538506D2DBF1DDC008DE191 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D538506C2DBF1DDC008DE191 /* GoodLift.app */,
+				D53850852DBF1DDD008DE191 /* GoodLiftTests.xctest */,
+				D538508F2DBF1DDD008DE191 /* GoodLiftUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D538506B2DBF1DDC008DE191 /* GoodLift */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D53850982DBF1DDD008DE191 /* Build configuration list for PBXNativeTarget "GoodLift" */;
+			buildPhases = (
+				D53850682DBF1DDC008DE191 /* Sources */,
+				D53850692DBF1DDC008DE191 /* Frameworks */,
+				D538506A2DBF1DDC008DE191 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				D538506E2DBF1DDC008DE191 /* GoodLift */,
+			);
+			name = GoodLift;
+			packageProductDependencies = (
+			);
+			productName = GoodLift;
+			productReference = D538506C2DBF1DDC008DE191 /* GoodLift.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D53850842DBF1DDD008DE191 /* GoodLiftTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D538509D2DBF1DDD008DE191 /* Build configuration list for PBXNativeTarget "GoodLiftTests" */;
+			buildPhases = (
+				D53850812DBF1DDD008DE191 /* Sources */,
+				D53850822DBF1DDD008DE191 /* Frameworks */,
+				D53850832DBF1DDD008DE191 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D53850872DBF1DDD008DE191 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D53850882DBF1DDD008DE191 /* GoodLiftTests */,
+			);
+			name = GoodLiftTests;
+			packageProductDependencies = (
+			);
+			productName = GoodLiftTests;
+			productReference = D53850852DBF1DDD008DE191 /* GoodLiftTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D538508E2DBF1DDD008DE191 /* GoodLiftUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D53850A02DBF1DDD008DE191 /* Build configuration list for PBXNativeTarget "GoodLiftUITests" */;
+			buildPhases = (
+				D538508B2DBF1DDD008DE191 /* Sources */,
+				D538508C2DBF1DDD008DE191 /* Frameworks */,
+				D538508D2DBF1DDD008DE191 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D53850912DBF1DDD008DE191 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D53850922DBF1DDD008DE191 /* GoodLiftUITests */,
+			);
+			name = GoodLiftUITests;
+			packageProductDependencies = (
+			);
+			productName = GoodLiftUITests;
+			productReference = D538508F2DBF1DDD008DE191 /* GoodLiftUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D53850642DBF1DDC008DE191 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					D538506B2DBF1DDC008DE191 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					D53850842DBF1DDD008DE191 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = D538506B2DBF1DDC008DE191;
+					};
+					D538508E2DBF1DDD008DE191 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = D538506B2DBF1DDC008DE191;
+					};
+				};
+			};
+			buildConfigurationList = D53850672DBF1DDC008DE191 /* Build configuration list for PBXProject "GoodLift" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D53850632DBF1DDC008DE191;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D538506D2DBF1DDC008DE191 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D538506B2DBF1DDC008DE191 /* GoodLift */,
+				D53850842DBF1DDD008DE191 /* GoodLiftTests */,
+				D538508E2DBF1DDD008DE191 /* GoodLiftUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D538506A2DBF1DDC008DE191 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D53850A42DBF1DF7008DE191 /* readme.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D53850832DBF1DDD008DE191 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D538508D2DBF1DDD008DE191 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D53850682DBF1DDC008DE191 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D53850812DBF1DDD008DE191 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D538508B2DBF1DDD008DE191 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D53850872DBF1DDD008DE191 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D538506B2DBF1DDC008DE191 /* GoodLift */;
+			targetProxy = D53850862DBF1DDD008DE191 /* PBXContainerItemProxy */;
+		};
+		D53850912DBF1DDD008DE191 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D538506B2DBF1DDC008DE191 /* GoodLift */;
+			targetProxy = D53850902DBF1DDD008DE191 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		D53850992DBF1DDD008DE191 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YAH93RZF3C;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GoodLift/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Good lift";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIStatusBarStyle = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.henry.GoodLift;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D538509A2DBF1DDD008DE191 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YAH93RZF3C;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GoodLift/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Good lift";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIStatusBarStyle = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.henry.GoodLift;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D538509B2DBF1DDD008DE191 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = YAH93RZF3C;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D538509C2DBF1DDD008DE191 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = YAH93RZF3C;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D538509E2DBF1DDD008DE191 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YAH93RZF3C;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.henry.GoodLiftTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GoodLift.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GoodLift";
+			};
+			name = Debug;
+		};
+		D538509F2DBF1DDD008DE191 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YAH93RZF3C;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.henry.GoodLiftTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GoodLift.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GoodLift";
+			};
+			name = Release;
+		};
+		D53850A12DBF1DDD008DE191 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YAH93RZF3C;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.henry.GoodLiftUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GoodLift;
+			};
+			name = Debug;
+		};
+		D53850A22DBF1DDD008DE191 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YAH93RZF3C;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.henry.GoodLiftUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GoodLift;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D53850672DBF1DDC008DE191 /* Build configuration list for PBXProject "GoodLift" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D538509B2DBF1DDD008DE191 /* Debug */,
+				D538509C2DBF1DDD008DE191 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D53850982DBF1DDD008DE191 /* Build configuration list for PBXNativeTarget "GoodLift" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D53850992DBF1DDD008DE191 /* Debug */,
+				D538509A2DBF1DDD008DE191 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D538509D2DBF1DDD008DE191 /* Build configuration list for PBXNativeTarget "GoodLiftTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D538509E2DBF1DDD008DE191 /* Debug */,
+				D538509F2DBF1DDD008DE191 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D53850A02DBF1DDD008DE191 /* Build configuration list for PBXNativeTarget "GoodLiftUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D53850A12DBF1DDD008DE191 /* Debug */,
+				D53850A22DBF1DDD008DE191 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D53850642DBF1DDC008DE191 /* Project object */;
+}
