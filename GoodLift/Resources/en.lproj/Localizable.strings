@@ -1,0 +1,11 @@
+/* 
+  Localizable.strings
+  GoodLift
+
+  Created by Việt Anh Trần on 30/4/25.
+  
+*/
+"power_earned" = "Power is earned. Not given.";
+"lets_lift" = "Let’s Lift";
+"you_vs_you" = "You vs. You. Every rep counts.";
+"welcome_back" = "Welcome back, Lifter.";

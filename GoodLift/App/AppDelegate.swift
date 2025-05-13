@@ -16,8 +16,9 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
                      didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
         
         self.window = UIWindow()
-        let launchVC = LaunchViewController()
-        self.window?.rootViewController = launchVC
+        let laucherVC = LaunchViewController()
+        
+        self.window?.rootViewController = laucherVC
         self.window?.makeKeyAndVisible()
         
         return true
